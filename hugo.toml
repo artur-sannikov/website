@@ -16,62 +16,72 @@ pagerSize = 20
 style = "github-dark"
 
 [params]
-  author = "Artur Sannikov"
-  info = "doctoral researcher | food science | bioinformatics"
-  description = "Artur's Personal Website"
-  keywords = "blog,developer,personal"
-  # avatarurl = "images/avatar.jpg"
-  #gravatar = "john.doe@example.com"
+author = "Artur Sannikov"
+info = "doctoral researcher | food science | bioinformatics"
+description = "Artur's Personal Website"
+keywords = "blog,developer,personal"
+# avatarurl = "images/avatar.jpg"
+#gravatar = "john.doe@example.com"
 
-  faviconSVG = "/img/favicon.svg"
-  favicon_32 = "/img/favicon-32x32.png"
-  favicon_16 = "/img/favicon-16x16.png"
+faviconSVG = "/img/favicon.svg"
+favicon_32 = "/img/favicon-32x32.png"
+favicon_16 = "/img/favicon-16x16.png"
 
-  since = 2025
+since = 2025
 
-  enableTwemoji = true
+enableTwemoji = true
 
-  colorScheme = "auto"
-  hidecolorschemetoggle = false
+colorScheme = "auto"
+hidecolorschemetoggle = false
 
-  # customCSS = ["css/custom.css"]
-  # customSCSS = ["scss/custom.scss"]
-  # customJS = ["js/custom.js"]
+# customCSS = ["css/custom.css"]
+# customSCSS = ["scss/custom.scss"]
+# customJS = ["js/custom.js"]
 
 [taxonomies]
-  category = "categories"
-  series = "series"
-  tag = "tags"
-  author = "authors"
+category = "categories"
+series = "series"
+tag = "tags"
+author = "authors"
 
 # Social links
 [[params.social]]
-  name = "Github"
-  icon = "fa-brands fa-github fa-2x"
-  weight = 1
-  url = "https://github.com/artur-sannikov/"
+name = "Github"
+icon = "fa-brands fa-github fa-2x"
+weight = 1
+url = "https://github.com/artur-sannikov/"
 [[params.social]]
-  name = "Orcid"
-  icon = "fa-brands fa-orcid fa-2x"
-  weight = 2
-  url = "https://orcid.org/0000-0001-7765-123X"
+name = "Codeberg"
+icon = "fa-brands fa-git-alt fa-2x"
+weight = 2
+url = "https://codeberg.org/arsann"
 [[params.social]]
-  name = "Mastodon"
-  icon = "fa-brands fa-mastodon fa-2x"
-  weight = 3
-  url = "https://toot.community/@arsann"
+name = "Orcid"
+icon = "fa-brands fa-orcid fa-2x"
+weight = 3
+url = "https://orcid.org/0000-0001-7765-123X"
 [[params.social]]
-  name = "LinkedIn"
-  icon = "fa-brands fa-linkedin fa-2x"
-  weight = 4
-  url = "https://www.linkedin.com/in/artur-sannikov-1b245a111"
+name = "Mastodon"
+icon = "fa-brands fa-mastodon fa-2x"
+weight = 4
+url = "https://toot.community/@arsann"
+[[params.social]]
+name = "LinkedIn"
+icon = "fa-brands fa-linkedin fa-2x"
+weight = 5
+url = "https://www.linkedin.com/in/artur-sannikov-1b245a111"
+
 
 # Menu links
 [[menu.main]]
-  name = "Blog"
-  weight = 1
-  url  = "posts/"
+name = "Blog"
+weight = 1
+url = "posts/"
 [[menu.main]]
-  name = "About"
-  weight = 2
-  url = "about/"
+name = "About"
+weight = 2
+url = "about/"
+[[menu.main]]
+name = "Contact"
+weight = 3
+url = "contact/"
