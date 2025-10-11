@@ -1,9 +1,8 @@
-baseurl = "http://www.example.com"
+baseurl = "https://asannikov.com"
 title = "Artur Sannikov"
 theme = "hugo-coder"
 languagecode = "en"
 defaultcontentlanguage = "en"
-
 
 [pagination]
 pagerSize = 20
