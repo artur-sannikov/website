@@ -13,7 +13,7 @@ I'm on the board of the
 [Finnish Society For Bioinformatics](https://www.bioinf.fi/). My role is to
 manage and create the website (the new website is a work in progress!).
 
-I'm a community moderator at [Dataquest](https://community.dataquest.io/)
+I'm a community moderator on [Dataquest](https://community.dataquest.io/)
 forum, where I select data science projects for the weekly Community Champion
 challenge. In the past few years, I've gone through over 1500 projects.
 
