@@ -9,15 +9,15 @@ metabolomics](https://hanhinevalab.com/) and
 I'm using R for my research. I also know Python, which I use for personal
 project.
 
-I'm in the board of the
+I'm on the board of the
 [Finnish Society For Bioinformatics](https://www.bioinf.fi/). My role is to
-manage and create the website (the new website is work in progress!).
+manage and create the website (the new website is a work in progress!).
 
 I'm a community moderator at [Dataquest](https://community.dataquest.io/)
 forum, where I select data science projects for the weekly Community Champion
-challenge. In the past few years, I've gone though over 1500 projects.
+challenge. In the past few years, I've gone through over 1500 projects.
 
 I like the idea of Infrastructure as Code, so I deploy
 [my homelab](https://codeberg.org/arsann/homelab) nearly automatically.
 I also run [NixOS](https://codeberg.org/arsann/nixos)
-to deploy my machines in declarative way.
+to deploy my machines in a declarative way.
