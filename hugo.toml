@@ -77,10 +77,14 @@ name = "Blog"
 weight = 1
 url = "posts/"
 [[menu.main]]
-name = "About"
+name = "Small tips"
 weight = 2
+url = "tips/"
+[[menu.main]]
+name = "About"
+weight = 3
 url = "about/"
 [[menu.main]]
 name = "Contact"
-weight = 3
+weight = 4
 url = "contact/"
