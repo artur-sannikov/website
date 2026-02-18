@@ -1,6 +1,6 @@
 +++
 date = '2026-02-18T15:58:43+02:00'
-draft = true
+draft = false
 authors = ["Artur Sannikov"]
 tags = []
 title = 'Chain Output of Linux Commands'
