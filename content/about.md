@@ -7,7 +7,7 @@ metabolomics](https://hanhinevalab.com/) and
 [Data Science](https://datascience.utu.fi/).
 
 I'm using R for my research. I also know Python, which I use for personal
-project.
+projects.
 
 I'm on the board of the
 [Finnish Society For Bioinformatics](https://www.bioinf.fi/). My role is to
