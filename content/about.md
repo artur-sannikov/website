@@ -3,7 +3,7 @@
 I'm Artur, and I live in Finland. I'm a doctoral researcher at the University
 of Turku, studying the effect of plant-based food on human gut, health and
 metabolism. I'm part of two research groups: [Food, gut & nutritional
-metabolomics](https://hanhinevalab.com/) and
+metabolomics](https://hanhinevalab.utu.fi/) and
 [Data Science](https://datascience.utu.fi/).
 
 I'm using R for my research. I also know Python, which I use for personal
