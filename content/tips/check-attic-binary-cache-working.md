@@ -76,8 +76,8 @@ machine cache.example.com
 password <attic_token>
 ```
 
-Password here is the token that you can create with `atticadm make-token`
-[command](https://docs.attic.rs/reference/atticadm-cli.html)
+Password here is the token that you can create with `atticd-atticadm make-token`
+[command](https://docs.attic.rs/reference/atticadm-cli.html).
 
 Check if `hello` exists in the cache:
 
