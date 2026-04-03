@@ -17,7 +17,10 @@ I'm a community moderator on [Dataquest](https://community.dataquest.io/)
 forum, where I select data science projects for the weekly Community Champion
 challenge. In the past few years, I've gone through over 1500 projects.
 
+I run my instance of Forgejo at
+[git.asannikov.com](https://git.asannikov.com).
+
 I like the idea of Infrastructure as Code, so I deploy
-[my homelab](https://codeberg.org/arsann/homelab) nearly automatically.
-I also run [NixOS](https://codeberg.org/arsann/nixos)
+[my homelab](https://git.asannikov.com/artur/homelab) nearly automatically.
+I also run [NixOS](https://git.asannikov.com/artur/nixos)
 to deploy my machines in a declarative way.
