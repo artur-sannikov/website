@@ -68,7 +68,7 @@ url = "https://orcid.org/0000-0001-7765-123X"
 name = "Mastodon"
 icon = "fa-brands fa-mastodon fa-2x"
 weight = 5
-url = "https://toot.community/@arsann"
+url = "https://mstdn.social/@arsann"
 [[params.social]]
 name = "LinkedIn"
 icon = "fa-brands fa-linkedin fa-2x"
